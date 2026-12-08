@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "node",
+  "upstream": {
+    "repository": "Actions-R-Us/actions-tagger",
+    "synced_tag": "v2.0.3",
+    "synced_commit": "330ddfac760021349fef7ff62b372f2f691c20fb",
+    "archived": false
+  }
+}
